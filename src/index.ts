@@ -17,4 +17,9 @@ export interface InferenceResponse {
   latencyMs: number;
 }
 
-// TODO: ModelStatus type needed for the new status endpoint
+export interface ModelStatus {
+  modelId: string;
+  status: 'training' | 'ready' | 'failed' | 'deploying';
+  progress: number;
+  lastUpdated: string;
+}
